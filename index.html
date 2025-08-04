@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pratik Naik | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- 3D Starfield Background -->
+  <canvas id="bg"></canvas>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="nav-container">
+      <div class="logo">PN.</div>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#home"><i class="ri-home-line"></i> Home</a></li>
+          <li><a href="#about"><i class="ri-user-line"></i> About</a></li>
+          <li><a href="#projects"><i class="ri-lightbulb-line"></i> Projects</a></li>
+          <li><a href="#education"><i class="ri-booklet-line"></i> Education</a></li>
+          <li><a href="#experience"><i class="ri-briefcase-line"></i> Experience</a></li>
+          <li><a href="#certifications"><i class="ri-award-line"></i> Certifications</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Home Section -->
+  <section id="home">
+    <div class="home-container">
+      <div class="home-left">
+        <h1 class="intro-text">Hi There! <span class="wave">👋</span><br>I'M <span class="highlight">PRATIK NAIK</span></h1>
+        <p class="sub-text"><span class="typed-role"></span></p>
+         <a href="https://www.linkedin.com/in/pratik-naik-33b506280/" target="_blank" class="linkedin-link">
+             <i class="ri-linkedin-box-fill"></i> Connect on LinkedIn
+         </a>
+      </div>
+      <div class="home-right">
+        <img src="images/Pratik.jpg" alt="Pratik Naik" class="profile-photo" />
+      </div>
+    </div>
+  </section>
+
+<!-- About Section -->
+<section id="about">
+  <div class="container">
+    <h2 class="section-title">About Me</h2>
+    <div class="about-text">
+      <p>
+        I am a <strong>data-driven professional</strong> with a strong focus on <strong>data analysis</strong>, <strong>database management</strong>, and <strong>business intelligence</strong>, while also having hands-on experience in <strong>web technologies</strong>. I’m passionate about transforming raw data into meaningful insights that drive informed business decisions and performance improvements.
+      </p>
+
+      <p><strong>My technical skill set includes:</strong></p>
+      <ul class="about-skills">
+        <li>🛢️ SQL for data querying, transformation, and relational database operations</li>
+        <li>🐍 Python for data analysis, automation, and visualization</li>
+        <li>📊 Power BI and Tableau for building interactive dashboards and business reports</li>
+        <li>📈 Excel for data cleaning, manipulation, and quick analysis</li>
+        <li>🌐 HTML, CSS, and JavaScript for building responsive and user-friendly web interfaces</li>
+        <li>⚛️ Frontend technologies like Bootstrap and React.js</li>
+      </ul>
+
+      <p><strong>Projects I've worked on include:</strong></p>
+      <ul class="about-skills">
+        <li>📊 Marketing Campaign Performance Analysis</li>
+        <li>📈 Sales Data Dashboards</li>
+        <li>📉 Customer Churn Prediction</li>
+        <li>🖥️ Interactive Web Dashboards for Business KPIs</li>
+      </ul>
+
+      <p>
+        These projects have helped me develop a solid understanding of how data supports <strong>digital strategy</strong>, <strong>user engagement</strong>, and <strong>operational efficiency</strong>.
+      </p>
+
+      <p>
+        I’m now seeking opportunities in roles such as <strong>Data Analyst</strong>, <strong>SQL Developer</strong>, <strong>Database Developer</strong>, or <strong>SQL Database Administrator</strong>, where I can contribute to impactful data solutions, integrate frontend tools for data presentation, and continue evolving as a well-rounded data professional.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- Projects Section Updated with Side-by-Side Layout -->
+<section id="projects">
+  <div class="container">
+    <h2 class="section-title">Projects</h2>
+    <div class="modern-project-grid">
+
+      <!-- DREAMNEST -->
+      <div class="modern-project-card">
+        <div class="project-image">
+          <img src="images/DREAMNEST.jpg" alt="DREAMNEST">
+        </div>
+        <div class="project-overlay">
+          <h3>DREAMNEST</h3>
+          <ul class="project-points">
+            <li>Developed a dynamic real estate platform using XAMPP for full-stack deployment.</li>
+            <li>Created responsive interfaces with HTML, CSS, and JavaScript.</li>
+            <li>Used PHP & MySQL for backend operations like admin login and data management.</li>
+            <li>Integrated JSON & Fetch API for dynamic content loading with an admin dashboard.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- DISEASES -->
+      <div class="modern-project-card">
+        <div class="project-image">
+          <img src="images/Diseases.jpg" alt="Diseases Prediction">
+        </div>
+        <div class="project-overlay">
+          <h3>Diseases Prediction</h3>
+          <ul class="project-points">
+            <li>Built a lung cancer prediction ML app using a Kaggle dataset.</li>
+            <li>Used Random Forest algorithm in Python for classification.</li>
+            <li>Frontend with HTML, CSS, Bootstrap for UI and result display.</li>
+            <li>Django used for backend integration and real-time prediction.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- TRUSAGE -->
+      <div class="modern-project-card">
+        <div class="project-image">
+          <img src="images/TruSage.jpg" alt="TruSage">
+        </div>
+        <div class="project-overlay">
+          <h3>TruSage</h3>
+          <ul class="project-points">
+            <li>Created a misinformation detection platform with ML models.</li>
+            <li>Focused on NLP with Python and Sci-kit Learn.</li>
+            <li>Integrated sentiment analysis and credibility scoring system.</li>
+            <li>Web interface using Flask and Bootstrap for interactive results.</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Education Section -->
+<section id="education">
+  <div class="container">
+    <h2 class="section-title">Education</h2>
+    <div class="education-block">
+      <h3>MCA – Master of Computer Applications</h3>
+      <p>AMC Engineering College, Bengaluru</p>
+      <p class="edu-date">Expected: 2025</p>
+    </div>
+
+    <div class="education-block">
+      <h3>B.Sc. – Computer Science</h3>
+      <p>Govt Arts & Science College, Karwar</p>
+      <p class="edu-date">2020 – 2023</p>
+    </div>
+  </div>
+</section>
+
+
+  <!-- Experience Section -->
+<section id="experience">
+  <div class="container">
+    <h2 class="section-title">Experience</h2>
+    <div class="experience-timeline">
+      <div class="experience-item">
+        <h3>Intern</h3>
+        <p class="company">TechCiti Software Consulting Private Limited | Nov 2024 – Jan 2025</p>
+        <p class="desc">Software Developer(Domain-Data Science)</p>
+        <p class="skills">
+          <ul class="about-skills">
+          <li>Worked on data-driven projects involving cleaning, analysing, and visualizing structured business data.</li>
+          <li>Developed Python scripts for automating data preparation, feature extraction, and reporting tasks.</li>
+          <li>Wrote SQL queries to retrieve, filter, and manipulate data from relational databases for business analysis.</li>
+          </ul>
+        <p class="skills">JavaScript, Python (Programming Language), Data Visualization, Seabor, Algorithm, HTML, SQL, Django, Problem Solving, Data Understanding, Data Science, Databases, Cascading Style Sheets (CSS), Pandas (Software), Data Analysis, ChatGPT, Data Cleaning, Artificial Intelligence (AI), Analytical Skills, SQLite, Deep Learning, Random Forest, Data Modeling, Anaconda, Data Processing </p>
+
+        </p>
+      </div>
+      <div class="experience-item">
+        <h3>Freelancer</h3>
+        <p class="company">Digital Marketing Areana | Jun 2021 – July 2024</p>
+        <p class="desc">Advertising/Marketing/Internet Marketing Service/Social Media Agency</p>
+         <ul class="about-skills">
+          <li>Planned and executed social media and digital marketing campaigns across multiple platforms.</li>
+          <li>Developed marketing strategies tailored to client goals, target audience, and brand identity.</li>
+          <li>Gained practical exposure to business insights, customer behaviour, and competitive market trends.</li>
+          <li>Planned and executed real campaigns on platforms like Instagram, Facebook, and Google Ads based on business objectives.</li>
+          <li>Helped clients increase visibility and grow their online presence through consistent branding and customer-focused messaging.</li>
+          <li>Managed campaign timelines independently, showing strong time management and multitasking skills.</li>
+          </ul>
+        <p class="skills">Influencer Marketing, Microsoft Excel, Teamwork, Spreadsheets, Social Media Risk Management, Marketing Analytics, Problem Solving, Data Understanding, Excel Dashboards, Social Engineering Awareness, Data Analysis, Time Management, Canva, ChatGPT, Analytical Skills, Social Media Marketing, Data Modeling, Communication, Digital Privacy, Tableau, Strategic Planning, Project Planning, Public Speaking, Influencer Marketing, Microsoft Excel, Teamwork, Spreadsheets, Social Media Risk Management, Marketing Analytics, Problem Solving, Data Understanding, Excel Dashboards, Social Engineering Awareness, Data Analysis, Time Management, Canva, ChatGPT, Analytical Skills, Social Media Marketing, Data Modeling, Communication, Digital Privacy, Tableau, Strategic Planning, Project Planning, Public Speaking</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Certifications Section -->
+<section id="certifications">
+  <div class="container">
+    <h2 class="section-title">Certifications</h2>
+    <div class="cert-glass-grid">
+
+      <div class="cert-glass-card">     
+        <a href="images/GIGA SKILL TECHNOLOGIES Pvt. Ltd..jpg" target="_blank">
+          <img src="images/GIGA SKILL TECHNOLOGIES Pvt. Ltd..jpg" alt="GIGA SKILL TECHNOLOGIES Pvt. Ltd.">
+        </a>
+        <div class="cert-content-glass">
+          <h3>Artificial Intelligence & Machine Learning using Python</h3>
+          <p>GIGA SKILL TECHNOLOGIES Pvt. Ltd.</p>
+          <span>Issued: Feb 2024</span>
+        </div>
+      </div>
+
+      <div class="cert-glass-card">
+        <a href="images/Aqmenz Automation Pvt. Ltd.jpg" target="_blank">
+          <img src="images/Aqmenz Automation Pvt. Ltd.jpg" alt="Aqmenz Automation Pvt. Ltd">
+        </a>
+        <div class="cert-content-glass">
+          <h3>Certificate of Appreciation.</h3>
+          <p>Aqmenz Automation Pvt. Ltd.,</p>
+          <span>Issued: March 2024</span>
+        </div>
+      </div>
+
+      <div class="cert-glass-card">
+        <a href="images/The Phoenix Guild Karnataka (TPG).jpg" target="_blank">
+          <img src="images/The Phoenix Guild Karnataka (TPG).jpg" alt="The Phoenix Guild Karnataka (TPG)">
+        </a>
+        <div class="cert-content-glass">
+          <h3>Web3 Bootcamp.</h3>
+          <p>The Phoenix Guild Karnataka (TPG)</p>
+          <span>Issued: May 2024</span>
+        </div>
+      </div>
+
+      <div class="cert-glass-card">
+        <a href="images/Ethical Hacking.jpg" target="_blank">
+          <img src="images/Ethical Hacking.jpg" alt="Ethical Hacking">
+        </a>
+        <div class="cert-content-glass">
+          <h3>Ethical Hacking</h3>
+          <p>Visvesvaraya Technological University (VTU)</p>
+          <span>Issued: Aug 2024</span>
+        </div>
+      </div>      
+
+     <div class="cert-glass-card">
+        <a href="images/Privacy and Security in Online Social Media.jpg" target="_blank">
+          <img src="images/Privacy and Security in Online Social Media.jpg" alt="Privacy and Security in Online Social Media">
+        </a>
+        <div class="cert-content-glass">
+          <h3>Privacy and Security in Online Social Media</h3>
+          <p>Visvesvaraya Technological University (VTU)</p>
+          <span>Issued: Sep 2024</span>
+        </div>
+      </div>   
+
+           <div class="cert-glass-card">
+        <a href="images/Accenture North America - Data Analytics and Visualization Job Simulation.jpg" target="_blank">
+          <img src="images/Accenture North America - Data Analytics and Visualization Job Simulation.jpg" alt="Accenture North America - Data Analytics and Visualization Job Simulation">
+        </a>
+        <div class="cert-content-glass">
+          <h3>Accenture North America - Data Analytics and Visualization Job Simulation</h3>
+          <p>Forage</p>
+          <span>Issued: Sep 2024</span>
+        </div>
+      </div>
+
+     <div class="cert-glass-card">
+        <a href="images/ZESTECH.jpg" target="_blank">
+          <img src="images/ZESTECH.jpg" alt="ZESTECH">
+        </a>
+        <div class="cert-content-glass">
+          <h3>Domain Training Program in Python with AI</h3>
+          <p>ZESTECH</p>
+          <span>Issued: Oct 2024</span>
+        </div>
+      </div>       
+
+     <div class="cert-glass-card">
+        <a href="images/Artificial Intelligence Fundamentals.jpg" target="_blank">
+          <img src="images/Artificial Intelligence Fundamentals.jpg" alt="Artificial Intelligence Fundamentals">
+        </a>
+        <div class="cert-content-glass">
+          <h3>Artificial Intelligence Fundamentals</h3>
+          <p>IBM</p>
+          <span>Issued: Jun 2025</span>
+        </div>
+      </div> 
+
+     <div class="cert-glass-card">
+        <a href="images/SQL and Relational Databases 101.jpg" target="_blank">
+          <img src="images/SQL and Relational Databases 101.jpg" alt="SQL and Relational Databases 101">
+        </a>
+        <div class="cert-content-glass">
+          <h3>SQL and Relational Databases 101</h3>
+          <p>IBM SkillsBuild</p>
+          <span>Issued: Jul 2024</span>
+        </div>
+      </div>  
+
+     <div class="cert-glass-card">
+        <a href="images/Power BI for Beginners.jpg" target="_blank">
+          <img src="images/Power BI for Beginners.jpg" alt="Power BI for Beginners">
+        </a>
+        <div class="cert-content-glass">
+          <h3>Power BI for Beginners</h3>
+          <p>Simplilearn</p>
+          <span>Issued: Jul 2024</span>
+        </div>
+      </div>  
+
+     <div class="cert-glass-card">
+        <a href="images/Cybersecurity Fundamentals.jpg" target="_blank">
+          <img src="images/Cybersecurity Fundamentals.jpg" alt="Cybersecurity Fundamentals">
+        </a>
+        <div class="cert-content-glass">
+          <h3>Cybersecurity Fundamentals</h3>
+          <p>IBM</p>
+          <span>Issued: Aug 2024</span>
+        </div>
+      </div>  
+      
+    </div>
+  </div>
+</section>
+
+  <script src="script.js"></script>
+  <script>
+    new Typed(".typed-role", {
+      strings: ["Data Analyst", "Problem Solver", "Freelancer", "SQL Developer","Database Developer", "Database Administrator", "SQL Database Administrator","Frontend Developer"],
+      typeSpeed: 60,
+      backSpeed: 30,
+      loop: true
+    });
+  </script>
+</body>
+</html>
